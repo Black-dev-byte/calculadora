@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal de Fernando Solorzano Bellido, estudiante de Computación e Informática.">
+  <title>Efrain Acho| Portafolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#inicio">Efrain<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-text">
+        <p class="eyebrow">HOLA, BIENVENIDO A MI PORTAFOLIO</p>
+        <h1>Soy <span>Efrain</span><br>Acho Cuespan</h1>
+        <h2>Estudiante de desarrollo de Sistema e Informática</h2>
+        <p class="intro">Me interesa el desarrollo web, la programación y la creación de soluciones digitales. Este espacio presenta mis aprendizajes y proyectos.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#proyectos">Ver mis proyectos</a>
+          <a class="btn secondary" href="#contacto">Contactarme</a>
+        </div>
+        <p class="institute">Instituto de Educación Superior Tecnológico Público José Pardo</p>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-glow"></div>
+        <img class="foto-perfil" src="perfil.webp" alt="Fotografía de Fernando Solorzano Bellido">
+        <p class="photo-caption">DESARROLLADOR EN FORMACIÓN</p>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre-mi">
+      <div class="section-heading">
+        <p class="eyebrow">CONÓCEME</p>
+        <h2>Sobre <span>mí</span></h2>
+      </div>
+      <div class="about-card">
+        <p>Soy estudiante de Computación e Informática en el Instituto José Pardo. Me encuentro desarrollando conocimientos en programación, bases de datos y diseño de páginas web.</p>
+        <p>Mi objetivo es seguir aprendiendo, mejorar mis habilidades y crear proyectos funcionales que ayuden a resolver necesidades reales.</p>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="section-heading">
+        <p class="eyebrow">LO QUE ESTOY APRENDIENDO</p>
+        <h2>Mis <span>habilidades</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span>01</span><h3>HTML5</h3><p>Estructura de páginas web.</p></article>
+        <article class="skill-card"><span>02</span><h3>CSS3</h3><p>Estilos y diseño adaptable.</p></article>
+        <article class="skill-card"><span>03</span><h3>JavaScript</h3><p>Interactividad en sitios web.</p></article>
+        <article class="skill-card"><span>04</span><h3>PHP</h3><p>Fundamentos de programación web.</p></article>
+        <article class="skill-card"><span>05</span><h3>MySQL</h3><p>Creación y gestión de bases de datos.</p></article>
+        <article class="skill-card"><span>06</span><h3>Java y C#</h3><p>Prácticas de programación.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="proyectos">
+      <div class="section-heading">
+        <p class="eyebrow">TRABAJOS Y PRÁCTICAS</p>
+        <h2>Mis <span>proyectos</span></h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">PROYECTO 01</div>
+          <h3>Lumen Calc</h3>
+          <p>Calculadora científica web con operaciones matemáticas y una interfaz interactiva.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">PROYECTO 02</div>
+          <h3>Sistema de ventas</h3>
+          <p>Práctica de administración de productos, clientes y ventas con PHP y MySQL.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">PROYECTO 03</div>
+          <h3>Web de cafetería</h3>
+          <p>Propuesta de sitio web para presentar productos y facilitar el contacto con clientes.</p>
+          <div class="tags"><span>Diseño web</span><span>Responsive</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="section-heading">
+        <p class="eyebrow">HABLEMOS</p>
+        <h2>Contacto</h2>
+      </div>
+      <div class="contact-card">
+        <p>¿Tienes una consulta o deseas conocer más sobre mis proyectos? Puedes escribirme.</p>
+        <a class="btn primary" href="mailto:tu_correo@gmail.com">Enviar correo</a>
+        <p class="email-note">Recuerda reemplazar tu_correo@gmail.com por tu dirección de correo real.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Fernando Solorzano Bellido. Portafolio personal.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
